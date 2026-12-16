@@ -107889,3 +107889,187 @@ index 75f0e67..ad94f15 100644
              DestroyTask(FindTaskIdByFunc(Task_TitleScreenMain));
          }
          break;
+diff --git a/graphics/trainers/back_pics/horte_back_pic.png b/graphics/trainers/back_pics/horte_back_pic.png
+old mode 100644
+new mode 100755
+index b04412e8920490bbf312d115e3f090b576a4c0fb..dbe8c0684e8dcf866f6d740320f69d2a4cfb3f10
+GIT binary patch
+literal 2627
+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
+
+literal 2220
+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
+
+diff --git a/graphics/trainers/palettes/horte_back_pic.pal b/graphics/trainers/palettes/horte_back_pic.pal
+old mode 100644
+new mode 100755
+index 1205b3e2f724eda52fd8dc670895e9e4118c3dcf..40a6349740521877a8a0cc8a6b5324d9985bbc53
+GIT binary patch
+literal 193
+zcmXYrO$tLn2!r=IMJ`Y<&j0e!UFo9G``@MUQ5+HDXPnpdeLg<d8=(kjLK@Ur)a=L>
+z%y2)f?^7B*H|E;Jols1!?gy=8WvW5hZoo@8!LzBpF&5|G31r?FvrpgHwL%-gJ?o~n
+UnX3MaoeQ^Q8{`=LCxQ<A03IwM%>V!Z
+
+literal 191
+zcmXYrO$tLn2!r=IMJ`Y<j?T~W(Ov1H(EH!zIm1H(LNtD#>;HcJt}jexP=}P%8dMK>
+zCf%KG32#QtQcP$rs+Fu`P4;Atx{Ym?A;{Y{xhAG_M6Dpi>gI4Y9#!f|+^NHHj!(eC
+UA;`|CaX%_3e|R=iCX7|M0o+(2e*gdg
+
+diff --git a/src/data.c b/src/data.c
+index 7f2b944a421cf159a0b1379a11662f72799a1009..16a0dd67c156c86a8b131ee4a3ea836a8720c7fb 100644
+--- a/src/data.c
++++ b/src/data.c
+@@ -75,6 +75,7 @@ const struct SpriteFrameImage gTrainerBackPicTable_OldMan[] =
+     gTrainerBackPic_OldMan + 0x0800, 0x0800,
+     gTrainerBackPic_OldMan + 0x1000, 0x0800,
+     gTrainerBackPic_OldMan + 0x1800, 0x0800,
++    gTrainerBackPic_OldMan + 0x2000, 0x0800,
+ };
+ 
+ const struct SpriteFrameImage gTrainerBackPicTable_RSBrendan[] =
+diff --git a/src/data/graphics/trainers.h b/src/data/graphics/trainers.h
+index 4a64bb6ec892baf49791e3ecb6037973ef520bd8..04850ea9a274095edc82537d9269e3a9ed7dd756 100644
+--- a/src/data/graphics/trainers.h
++++ b/src/data/graphics/trainers.h
+@@ -445,7 +445,7 @@ const u32 gTrainerPalette_Painter[] = INCBIN_U32("graphics/trainers/palettes/pai
+ const u8 gTrainerBackPic_Red[] = INCBIN_U8("graphics/trainers/back_pics/red_back_pic.4bpp");
+ const u8 gTrainerBackPic_Leaf[] = INCBIN_U8("graphics/trainers/back_pics/leaf_back_pic.4bpp");
+ const u8 gTrainerBackPic_Pokedude[] = INCBIN_U8("graphics/trainers/back_pics/pokedude_back_pic.4bpp");
+-const u8 gTrainerBackPic_OldMan[] = INCBIN_U8("graphics/trainers/front_pics/spenser_front_pic.4bpp"); // Daily Gold: reuse Spenser's front portrait as the player back pic
++const u8 gTrainerBackPic_OldMan[] = INCBIN_U8("graphics/trainers/back_pics/horte_back_pic.4bpp"); // Daily Gold: HORTE de espaldas
+ 
+ const u8 gTrainerBackPic_RSBrendan[] = INCBIN_U8("graphics/trainers/back_pics/ruby_sapphire_brendan_back_pic.4bpp");
+ const u8 gTrainerBackPic_RSMay[] = INCBIN_U8("graphics/trainers/back_pics/ruby_sapphire_may_back_pic.4bpp");
+@@ -453,4 +453,4 @@ const u8 gTrainerBackPic_RSMay[] = INCBIN_U8("graphics/trainers/back_pics/ruby_s
+ const u32 gTrainerPalette_RedBackPic[] = INCBIN_U32("graphics/trainers/palettes/red_back_pic.gbapal.lz");
+ const u32 gTrainerPalette_LeafBackPic[] = INCBIN_U32("graphics/trainers/palettes/leaf_back_pic.gbapal.lz");
+ const u32 gTrainerPalette_PokedudeBackPic[] = INCBIN_U32("graphics/trainers/palettes/pokedude_back_pic.gbapal.lz");
+-const u32 gTrainerPalette_OldManBackPic[] = INCBIN_U32("graphics/trainers/front_pics/spenser_front_pic.gbapal.lz"); // Daily Gold: palette for Spenser's reused portrait
++const u32 gTrainerPalette_OldManBackPic[] = INCBIN_U32("graphics/trainers/palettes/horte_back_pic.gbapal.lz");
+diff --git a/src/data/trainer_graphics/back_pic_anims.h b/src/data/trainer_graphics/back_pic_anims.h
+index 833a0cb2856b39c618d21e8b3bee134e8f1a5f1c..64c7954cf0e9209487f69eb70b1020e5d29de6b1 100644
+--- a/src/data/trainer_graphics/back_pic_anims.h
++++ b/src/data/trainer_graphics/back_pic_anims.h
+@@ -67,7 +67,7 @@ const union AnimCmd *const sBackAnims_Pokedude[] = {
+ 
+ const union AnimCmd *const sBackAnims_OldMan[] = {
+     sAnim_GeneralFrame0,
+-    sAnimCmd_OldMan_1
++    sAnimCmd_Red_1
+ };
+ 
+ const union AnimCmd *const sBackAnims_RSBrendan[] = {
+diff --git a/src/data/trainer_graphics/back_pic_tables.h b/src/data/trainer_graphics/back_pic_tables.h
+index 116dd02dedaa234a63c65bd7e50e3b31644fe5de..ed75fbe4e76c4db1988a83184439c0166b5b734f 100644
+--- a/src/data/trainer_graphics/back_pic_tables.h
++++ b/src/data/trainer_graphics/back_pic_tables.h
+@@ -4,7 +4,7 @@ const struct MonCoords gTrainerBackPicCoords[] = {
+     [TRAINER_BACK_PIC_RUBY_SAPPHIRE_BRENDAN] = {.size = 8, .y_offset = 4},
+     [TRAINER_BACK_PIC_RUBY_SAPPHIRE_MAY] = {.size = 8, .y_offset = 4},
+     [TRAINER_BACK_PIC_POKEDUDE] = {.size = 8, .y_offset = 4},
+-    [TRAINER_BACK_PIC_OLD_MAN] = {.size = 8, .y_offset = 4}
++    [TRAINER_BACK_PIC_OLD_MAN] = {.size = 8, .y_offset = 5}
+ };
+ 
+ const struct CompressedSpriteSheet gTrainerBackPicTable[] = {
+@@ -13,7 +13,7 @@ const struct CompressedSpriteSheet gTrainerBackPicTable[] = {
+     { (const u32 *)gTrainerBackPic_RSBrendan, 0x2000, 2 },
+     { (const u32 *)gTrainerBackPic_RSMay, 0x2000, 3 },
+     { (const u32 *)gTrainerBackPic_Pokedude, 0x2000, 4 },
+-    { (const u32 *)gTrainerBackPic_OldMan, 0x2000, 5 }
++    { (const u32 *)gTrainerBackPic_OldMan, 0x2800, 5 }
+ };
+ 
+ const struct CompressedSpritePalette gTrainerBackPicPaletteTable[] = {
